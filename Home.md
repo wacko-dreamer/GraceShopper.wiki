@@ -1,7 +1,7 @@
 Welcome to the GraceShopper wiki!
 
 Reset everything
-* > git fetch origin
+* `git fetch origin`
 * git reset —-hard origin/master
 
 Make sure to have fresh master
