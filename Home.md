@@ -32,5 +32,6 @@ Locally work with someone else’s branch
 
 Create local copy
 ​* git checkout -b someone-elses-feature​
+
 Now you can commit and push against their branch as well
 When a branch has been merged on GitHub - delete the local branch version of it and pull down your new changes to master
