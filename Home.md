@@ -15,6 +15,8 @@ Create branch of ​master​ & switch
 * `git checkout -b tams_branch`
 
 Continually edit and commit
+* `git add .`
+* `git commit -m 'commit message'`
 * `git push origin tams_branch`
 
 Switch branch (checkout)
