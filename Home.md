@@ -6,7 +6,7 @@ Reset everything
 
 Make sure to have fresh master
 * git checkout master​
-​​* or ​git checkout origin/master​ (to prevent comparing changes)
+* or git checkout origin/master​ (to prevent comparing changes)
 * git pull origin master​
 
 ​​Check branch
