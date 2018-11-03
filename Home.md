@@ -5,8 +5,7 @@ Reset everything
 * git reset —-hard origin/master
 
 Make sure to have fresh master
-* git checkout master​
-* or git checkout origin/master​ (to prevent comparing changes)
+* git checkout master​ or git checkout origin/master​ (to prevent comparing changes)
 * git pull origin master​
 
 ​​Check branch
